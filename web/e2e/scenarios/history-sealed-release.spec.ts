@@ -145,9 +145,7 @@ test(
 		).toBeTruthy();
 		test.setTimeout(300_000);
 		await setFlagOverrides(context, baseURL!, {
-			'history-key-enrollment': true,
-			// The router sends some prompts to the agent; this test is about the files.
-			'agent-mode': false
+			'history-key-enrollment': true
 		});
 		const canary = `canary-kestrel-${Date.now().toString(36)}`;
 		await signedInWithSealedChat(page, canary);
@@ -210,8 +208,7 @@ test(
 		test.setTimeout(300_000);
 		await setFlagOverrides(context, baseURL!, {
 			'history-key-enrollment': true,
-			'share-links': true,
-			'agent-mode': false
+			'share-links': true
 		});
 		const canary = `canary-osprey-${Date.now().toString(36)}`;
 		const id = await signedInWithSealedChat(page, canary);

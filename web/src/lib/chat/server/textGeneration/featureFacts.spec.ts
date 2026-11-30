@@ -98,7 +98,7 @@ describe("resolveFeatureFacts model choice and web search", () => {
 	const listed = [
 		{ id: "mistral-large-2512", displayName: "Mistral Large 3" },
 		{ id: "swiss-ai/apertus-v1.5-70b", displayName: "Apertus 1.5 70B" },
-		{ id: "potluck-agent", displayName: "Agent", unlisted: true },
+		{ id: "hidden-side-call", displayName: "Side call", unlisted: true },
 	];
 
 	it("marks the native turn's facts as having search_catalog, and the pipeline turn's as not", () => {
